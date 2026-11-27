@@ -1,0 +1,15 @@
+# PyTorch is often preinstalled in Google Colab. If installing it locally,
+# choose the build for your CPU/CUDA setup from https://pytorch.org/get-started/locally/.
+torch>=2.2
+
+# Tokenization and pretrained language models
+tokenizers>=0.15
+transformers>=4.40
+datasets>=2.18
+accelerate>=0.28
+
+# Training metrics, data handling, and plots
+torchmetrics>=1.3
+scikit-learn>=1.4
+pandas>=2.0
+matplotlib>=3.8
