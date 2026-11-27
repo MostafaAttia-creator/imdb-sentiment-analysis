@@ -3,6 +3,21 @@ __pycache__/
 venv/
 .venv/
 ai_env/
+imdb_dataset/
+*.pt
+*.safetensors
+*.bin
+*.zip
+bert_imdb/
+bert_imdb_final/
+.env
+EOFcat > .gitignore << 'EOF'
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+ai_env/
+imdb_dataset/
 *.pt
 *.safetensors
 *.bin
