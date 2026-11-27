@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+ai_env/
+*.pt
+*.safetensors
+*.bin
+*.zip
+bert_imdb/
+bert_imdb_final/
+.env
