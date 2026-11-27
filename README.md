@@ -77,29 +77,6 @@ Precision, recall and F1 are 0.92 for both classes.
 - Learning rate 2e-5, batch size 16, 3 epochs, weight decay 0.01, mixed precision (fp16), max length 256.
 - The best epoch by validation accuracy is restored at the end of training.
 
-## Project Structure
-
-```
-.
-├── notebooks/
-│   ├── 01_gru_bigru_bpe.ipynb
-│   ├── 02_gru_bigru_bert_tokenizer.ipynb
-│   └── 03_bert_finetuning.ipynb
-├── models/
-├── README.md
-└── requirements.txt
-```
-
-Rename the notebook files to match your repository.
-
-## Getting Started
-
-```bash
-git clone https://github.com/MostafaAttia-creator/<repo-name>.git
-cd <repo-name>
-pip install torch torchmetrics datasets tokenizers transformers accelerate scikit-learn pandas matplotlib
-```
-
 Run the notebooks in order. A GPU is recommended; the experiments were run on a Colab T4.
 
 ### Inference with the fine-tuned BERT
